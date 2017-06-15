@@ -22,6 +22,6 @@ expect {
 }
 interact
 
-存储为login.sh 到/usr/local/bin路径下
+存储为login.sh 到/usr/local/bin路径下,并设置权限为777.
 
 在iterm的profiles中，添加各服务器，在command->login shell ,然后在 Send text at start 中写入：login.sh ip即可
